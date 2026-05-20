@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>틈새 건강 퀘스트 v2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 헤더 -->
+        <header class="app-header">
+            <h1>🌿 틈새 건강 퀘스트</h1>
+            <p>교실과 집에서 바로 하는 1분 리프레시</p>
+        </header>
+
+        <!-- 4. 점수 및 레벨 확인 카드 -->
+        <div class="card status-card">
+            <div class="level-badge" id="user-level">LV.1 새싹</div>
+            <div class="score-info">
+                <span>총 점수: <strong id="user-score">0</strong> XP</span>
+            </div>
+            <!-- 경험치 바 시각화 -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar" style="width: 0%;"></div>
+            </div>
+            <p class="next-level-tip" id="level-tip">다음 레벨까지 100 XP 남음</p>
+        </div>
+
+        <!-- 1. 카테고리 선택 영역 -->
+        <div class="category-selector-area">
+            <label for="category-select">🎯 퀘스트 종류 선택 :</label>
+            <select id="category-select">
+                <option value="all">전체 무작위</option>
+                <option value="posture">🧘‍♂️ 바른 자세 퀘스트</option>
+                <option value="exercise">🏃‍♂️ 1분 운동 퀘스트</option>
+                <option value="water">💧 물 마시기 퀘스트</option>
+            </select>
+        </div>
+
+        <!-- 2 & 3. 미션 확인 및 완료 카드 -->
+        <div class="card mission-card">
+            <div class="category-badge" id="mission-category">준비 완료</div>
+            <p class="mission-text" id="mission-text">위에서 카테고리를 고르고 아래 버튼을 눌러 퀘스트를 뽑으세요!</p>
+            
+            <!-- 완료했어요 버튼 -->
+            <button id="complete-btn" class="btn btn-complete" style="display: none;">
+                ✓ 완료했어요! (+20 XP)
+            </button>
+        </div>
+
+        <!-- 미션 뽑기 버튼 -->
+        <div class="action-area">
+            <button id="draw-btn" class="btn btn-draw">
+                🎲 미션 뽑기 클릭
+            </button>
+        </div>
+
+        <!-- 5. 최근 완료 기록 확인 카드 -->
+        <div class="card log-card">
+            <h3>📜 최근 완료 기록 (최대 5개)</h3>
+            <ul class="log-list" id="log-list">
+                <li class="empty-log">아직 완료한 기록이 없습니다.</li>
+            </ul>
+        </div>
+
+        <!-- 하단 안내문 -->
+        <footer class="app-footer">
+            <p>이 앱은 생활습관 참고용입니다.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

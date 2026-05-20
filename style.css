@@ -1,0 +1,202 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+}
+
+body {
+    background-color: #f0f7f4;
+    color: #2c3e50;
+    padding: 20px 15px;
+}
+
+.app-container {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.app-header h1 {
+    font-size: 20pt;
+    color: #1e4d41;
+}
+
+.app-header p {
+    font-size: 11pt;
+    color: #648a81;
+}
+
+/* 카드 공통 */
+.card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2eee9;
+}
+
+/* 점수 및 레벨 정보 스타일 */
+.status-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #ffffff 0%, #f4faf7 100%);
+}
+
+.level-badge {
+    background-color: #2b7a78;
+    color: white;
+    padding: 4px 12px;
+    font-weight: bold;
+    font-size: 11pt;
+    border-radius: 30px;
+    margin-bottom: 8px;
+}
+
+.score-info {
+    font-size: 12pt;
+    margin-bottom: 10px;
+}
+
+.score-info strong {
+    font-size: 16pt;
+    color: #2b7a78;
+}
+
+/* 경험치 프로그레스 바 */
+.progress-container {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 12px;
+    overflow: hidden;
+    margin-bottom: 6px;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #4caf50;
+    width: 0%;
+    transition: width 0.4s ease;
+}
+
+.next-level-tip {
+    font-size: 9pt;
+    color: #78909c;
+}
+
+/* 카테고리 셀렉터 */
+.category-selector-area {
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: 1px solid #e2eee9;
+}
+
+.category-selector-area label {
+    font-size: 10.5pt;
+    font-weight: bold;
+    color: #455a64;
+}
+
+#category-select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #cfd8dc;
+    font-size: 10.5pt;
+    outline: none;
+    color: #37474f;
+    cursor: pointer;
+}
+
+/* 미션 카드 */
+.mission-card {
+    text-align: center;
+    min-height: 160px;
+}
+
+.category-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    background-color: #eceff1;
+    color: #546e7a;
+    font-weight: bold;
+    font-size: 9.5pt;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.category-badge.posture { background-color: #e0f2f1; color: #00695c; }
+.category-badge.exercise { background-color: #e3f2fd; color: #1565c0; }
+.category-badge.water { background-color: #e8f5e9; color: #2e7d32; }
+
+.mission-text {
+    font-size: 12pt;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    word-break: keep-all;
+}
+
+/* 버튼 정의 */
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 11.5pt;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:active { transform: scale(0.98); }
+.btn-draw { background-color: #3a86c8; color: #ffffff; margin-bottom: 16px;}
+.btn-draw:hover { background-color: #2a75b7; }
+.btn-complete { background-color: #4caf50; color: #ffffff; }
+.btn-complete:hover { background-color: #43a047; }
+
+/* 기록 로그 카드 */
+.log-card h3 {
+    font-size: 11pt;
+    color: #37474f;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eceff1;
+    padding-bottom: 6px;
+}
+
+.log-list {
+    list-style: none;
+    text-align: left;
+}
+
+.log-item {
+    font-size: 10pt;
+    padding: 8px 0;
+    border-bottom: 1px dashed #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.log-item:last-child { border-bottom: none; }
+.log-text { color: #455a64; max-width: 75%; }
+.log-time { color: #b0bec5; font-size: 8.5pt; }
+.empty-log { text-align: center; color: #b0bec5; font-size: 10pt; padding: 10px 0; }
+
+.app-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 9pt;
+    color: #94a3b8;
+}
